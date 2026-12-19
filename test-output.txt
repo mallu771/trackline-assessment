@@ -1,0 +1,24 @@
+
+[1m[7m[36m RUN [39m[27m[22m [36mv2.1.9 [39m[90mD:/trackline-assessment[39m
+
+
+[31m⎯⎯⎯⎯⎯⎯[1m[7m Failed Suites 2 [27m[22m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[31m[1m[7m FAIL [27m[22m[39m src/lib/api.test.js[2m [ src/lib/api.test.js ][22m
+[31m[1m[7m FAIL [27m[22m[39m src/lib/utils.test.js[2m [ src/lib/utils.test.js ][22m
+[31m[1mReferenceError[22m: expect is not defined[39m
+[36m [2m❯[22m node_modules/@testing-library/jest-dom/dist/index.mjs:[2m9:1[22m[39m
+    [90m  7| [39m[35mimport[39m [32m'css.escape'[39m[33m;[39m
+    [90m  8| [39m
+    [90m  9| [39mexpect[33m.[39m[34mextend[39m(extensions)[33m;[39m
+    [90m   | [39m[31m^[39m
+    [90m 10| [39m
+[90m [2m❯[22m src/test/setup.js:[2m1:1[22m[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯[22m[39m
+
+[2m Test Files [22m [1m[31m2 failed[39m[22m[90m (2)[39m
+[2m      Tests [22m [2mno tests[22m
+[2m   Start at [22m 10:22:52
+[2m   Duration [22m 3.37s[2m (transform 41ms, setup 0ms, collect 0ms, tests 0ms, environment 4.06s, prepare 584ms)[22m
+

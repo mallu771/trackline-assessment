@@ -1,0 +1,346 @@
+{
+  "issues": [
+    {
+      "id": 1,
+      "title": "Login button unresponsive on mobile",
+      "description": "This issue tracks the work needed to login button unresponsive on mobile. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "open",
+      "priority": "low",
+      "assignee": "Arjun Mehta",
+      "createdAt": "2026-12-19T10:27:07.111Z"
+    },
+    {
+      "id": 2,
+      "title": "Dashboard cards show incorrect totals",
+      "description": "This issue tracks the work needed to dashboard cards show incorrect totals. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "in_progress",
+      "priority": "high",
+      "assignee": "Sneha Rao",
+      "createdAt": "2026-11-01T07:30:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Improve navigation menu accessibility",
+      "description": "This issue tracks the work needed to improve navigation menu accessibility. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "in_progress",
+      "priority": "low",
+      "assignee": "Rahul Sharma",
+      "createdAt": "2026-10-31T18:30:00Z"
+    },
+    {
+      "id": 4,
+      "title": "Export report downloads an empty file",
+      "description": "This issue tracks the work needed to export report downloads an empty file. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Mallikarjun",
+      "createdAt": "2026-10-31T05:30:00Z"
+    },
+    {
+      "id": 5,
+      "title": "Search results are not updated",
+      "description": "This issue tracks the work needed to search results are not updated. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Priya Nair",
+      "createdAt": "2026-10-30T16:30:00Z"
+    },
+    {
+      "id": 6,
+      "title": "Profile avatar is missing",
+      "description": "This issue tracks the work needed to profile avatar is missing. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "open",
+      "priority": "low",
+      "assignee": "Arjun Mehta",
+      "createdAt": "2026-10-30T03:30:00Z"
+    },
+    {
+      "id": 7,
+      "title": "Add pagination to activity feed",
+      "description": "This issue tracks the work needed to add pagination to activity feed. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Sneha Rao",
+      "createdAt": "2026-10-29T14:30:00Z"
+    },
+    {
+      "id": 8,
+      "title": "Fix alignment on settings page",
+      "description": "This issue tracks the work needed to fix alignment on settings page. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Rahul Sharma",
+      "createdAt": "2026-10-29T01:30:00Z"
+    },
+    {
+      "id": 9,
+      "title": "Notification badge does not clear",
+      "description": "This issue tracks the work needed to notification badge does not clear. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "open",
+      "priority": "low",
+      "assignee": "Mallikarjun",
+      "createdAt": "2026-10-28T12:30:00Z"
+    },
+    {
+      "id": 10,
+      "title": "Improve API error messaging",
+      "description": "This issue tracks the work needed to improve api error messaging. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Priya Nair",
+      "createdAt": "2026-10-27T23:30:00Z"
+    },
+    {
+      "id": 11,
+      "title": "User invitation email is delayed",
+      "description": "This issue tracks the work needed to user invitation email is delayed. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Arjun Mehta",
+      "createdAt": "2026-10-27T10:30:00Z"
+    },
+    {
+      "id": 12,
+      "title": "Dark mode contrast is too low",
+      "description": "This issue tracks the work needed to dark mode contrast is too low. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "open",
+      "priority": "low",
+      "assignee": "Sneha Rao",
+      "createdAt": "2026-10-26T21:30:00Z"
+    },
+    {
+      "id": 13,
+      "title": "Update billing form validation",
+      "description": "This issue tracks the work needed to update billing form validation. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Rahul Sharma",
+      "createdAt": "2026-10-26T08:30:00Z"
+    },
+    {
+      "id": 14,
+      "title": "Table sorting is inconsistent",
+      "description": "This issue tracks the work needed to table sorting is inconsistent. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Mallikarjun",
+      "createdAt": "2026-10-25T19:30:00Z"
+    },
+    {
+      "id": 15,
+      "title": "Mobile sidebar overlaps content",
+      "description": "This issue tracks the work needed to mobile sidebar overlaps content. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "open",
+      "priority": "low",
+      "assignee": "Priya Nair",
+      "createdAt": "2026-10-25T06:30:00Z"
+    },
+    {
+      "id": 16,
+      "title": "Add keyboard shortcuts to editor",
+      "description": "This issue tracks the work needed to add keyboard shortcuts to editor. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Arjun Mehta",
+      "createdAt": "2026-10-24T17:30:00Z"
+    },
+    {
+      "id": 17,
+      "title": "Session expires without warning",
+      "description": "This issue tracks the work needed to session expires without warning. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Sneha Rao",
+      "createdAt": "2026-10-24T04:30:00Z"
+    },
+    {
+      "id": 18,
+      "title": "Loading spinner stays visible",
+      "description": "This issue tracks the work needed to loading spinner stays visible. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "open",
+      "priority": "low",
+      "assignee": "Rahul Sharma",
+      "createdAt": "2026-10-23T15:30:00Z"
+    },
+    {
+      "id": 19,
+      "title": "Date picker ignores timezone",
+      "description": "This issue tracks the work needed to date picker ignores timezone. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Mallikarjun",
+      "createdAt": "2026-10-23T02:30:00Z"
+    },
+    {
+      "id": 20,
+      "title": "Fix broken image placeholders",
+      "description": "This issue tracks the work needed to fix broken image placeholders. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Priya Nair",
+      "createdAt": "2026-10-22T13:30:00Z"
+    },
+    {
+      "id": 21,
+      "title": "Improve empty state messaging",
+      "description": "This issue tracks the work needed to improve empty state messaging. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "open",
+      "priority": "low",
+      "assignee": "Arjun Mehta",
+      "createdAt": "2026-10-22T00:30:00Z"
+    },
+    {
+      "id": 22,
+      "title": "CSV import rejects valid rows",
+      "description": "This issue tracks the work needed to csv import rejects valid rows. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Sneha Rao",
+      "createdAt": "2026-10-21T11:30:00Z"
+    },
+    {
+      "id": 23,
+      "title": "Add confirmation before deletion",
+      "description": "This issue tracks the work needed to add confirmation before deletion. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Rahul Sharma",
+      "createdAt": "2026-10-20T22:30:00Z"
+    },
+    {
+      "id": 24,
+      "title": "Filter state resets on refresh",
+      "description": "This issue tracks the work needed to filter state resets on refresh. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "open",
+      "priority": "low",
+      "assignee": "Mallikarjun",
+      "createdAt": "2026-10-20T09:30:00Z"
+    },
+    {
+      "id": 25,
+      "title": "Resolve duplicate notifications",
+      "description": "This issue tracks the work needed to resolve duplicate notifications. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Priya Nair",
+      "createdAt": "2026-10-19T20:30:00Z"
+    },
+    {
+      "id": 26,
+      "title": "Update onboarding checklist",
+      "description": "This issue tracks the work needed to update onboarding checklist. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Arjun Mehta",
+      "createdAt": "2026-10-19T07:30:00Z"
+    },
+    {
+      "id": 27,
+      "title": "Improve form field descriptions",
+      "description": "This issue tracks the work needed to improve form field descriptions. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "open",
+      "priority": "low",
+      "assignee": "Sneha Rao",
+      "createdAt": "2026-10-18T18:30:00Z"
+    },
+    {
+      "id": 28,
+      "title": "Fix issue detail page spacing",
+      "description": "This issue tracks the work needed to fix issue detail page spacing. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Rahul Sharma",
+      "createdAt": "2026-10-18T05:30:00Z"
+    },
+    {
+      "id": 29,
+      "title": "Add retry for failed requests",
+      "description": "This issue tracks the work needed to add retry for failed requests. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Mallikarjun",
+      "createdAt": "2026-10-17T16:30:00Z"
+    },
+    {
+      "id": 30,
+      "title": "Correct priority badge colors",
+      "description": "This issue tracks the work needed to correct priority badge colors. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "open",
+      "priority": "low",
+      "assignee": "Priya Nair",
+      "createdAt": "2026-10-17T03:30:00Z"
+    },
+    {
+      "id": 31,
+      "title": "Prevent double form submission",
+      "description": "This issue tracks the work needed to prevent double form submission. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Arjun Mehta",
+      "createdAt": "2026-10-16T14:30:00Z"
+    },
+    {
+      "id": 32,
+      "title": "Improve screen reader labels",
+      "description": "This issue tracks the work needed to improve screen reader labels. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Sneha Rao",
+      "createdAt": "2026-10-16T01:30:00Z"
+    },
+    {
+      "id": 33,
+      "title": "Add issue activity timeline",
+      "description": "This issue tracks the work needed to add issue activity timeline. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "open",
+      "priority": "low",
+      "assignee": "Rahul Sharma",
+      "createdAt": "2026-10-15T12:30:00Z"
+    },
+    {
+      "id": 34,
+      "title": "Fix long title wrapping",
+      "description": "This issue tracks the work needed to fix long title wrapping. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Mallikarjun",
+      "createdAt": "2026-10-14T23:30:00Z"
+    },
+    {
+      "id": 35,
+      "title": "Support browser back navigation",
+      "description": "This issue tracks the work needed to support browser back navigation. Please investigate, implement a fix, and verify the result across supported screen sizes.",
+      "status": "done",
+      "priority": "high",
+      "assignee": "Priya Nair",
+      "createdAt": "2026-10-14T10:30:00Z"
+    },
+    {
+      "title": "ndmwbdmbwembd",
+      "description": "kljlkkjbjkbjhvhjvhj",
+      "status": "in_progress",
+      "priority": "medium",
+      "assignee": "Mallikarjun",
+      "createdAt": "2026-12-19T10:26:42.683Z",
+      "id": 36
+    },
+    {
+      "title": "fewqfewfeqwfgre",
+      "description": "fewqfewqwr",
+      "status": "open",
+      "priority": "medium",
+      "assignee": "Mallikarjun",
+      "createdAt": "2026-12-19T11:41:16.603Z",
+      "id": 37
+    },
+    {
+      "title": "vvfcvdfvdfv",
+      "description": "vdsfefewfewf",
+      "status": "open",
+      "priority": "medium",
+      "assignee": "Priya Nair",
+      "createdAt": "2026-12-19T11:41:46.006Z",
+      "id": 38
+    }
+  ]
+}
